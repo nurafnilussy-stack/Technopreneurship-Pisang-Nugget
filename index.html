@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pisang Nugget Sidoarjo — Cemilan renyah kekinian dengan berbagai topping favorit: coklat, tiramisu, matcha, dan keju. Mulai Rp10.000!">
+  <meta name="keywords"    content="pisang nugget, cemilan sidoarjo, topping coklat, topping keju, matcha, tiramisu, jajanan kekinian">
+  <meta name="author"      content="Pisang Nugget Sidoarjo">
+
+  <title>Pisang Nugget — Cemilan Renyah Kekinian Sidoarjo</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVBAR
+       ================================================================ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <div class="nav-logo-icon"></div>
+        <img src="logo_pisang_nugget-removebg-preview.png" alt ="Logo Pisang Nugget" style="width:48px; heigth:aoto;">
+      Pisang<span>Nugget</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#harga">Harga</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li>
+        <a href="https://wa.me/6282284034734" target="_blank" class="nav-cta">
+          Pesan Sekarang
+        </a>
+      </li>
+    </ul>
+
+    <!-- Hamburger (mobile) -->
+    <div class="nugget-pisang-hitz-foto-resep-utama.jpg" onclick="toggleMenu()" aria-label="Buka Menu" role="button" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#tentang" onclick="closeMenu()">Tentang</a>
+    <a href="#menu"    onclick="closeMenu()">Menu</a>
+    <a href="#harga"   onclick="closeMenu()">Harga</a>
+    <a href="#galeri"  onclick="closeMenu()">Galeri</a>
+    <a href="https://wa.me/6282284034734" target="_blank">📲 Pesan via WhatsApp</a>
+  </div>
+
+
+  <!-- ================================================================
+       HERO SECTION
+       ================================================================ -->
+  <section class="hero" id="beranda">
+    <div class="hero-text">
+      <div class="hero-badge">🍌 Cemilan Kekinian Sidoarjo</div>
+
+      <h1 class="hero-title">
+        Pisang Nugget<br><em>Lezat</em> & Kekinian
+      </h1>
+
+      <p class="hero-sub">
+        Cemilan renyah dengan berbagai topping favorit — coklat, keju, tiramisu,
+        dan matcha yang bikin nagih setiap gigitan!
+      </p>
+
+      <div class="hero-btns">
+        <a
+          href="https://wa.me/6282284034734?text=Halo,%20saya%20mau%20pesan%20Pisang%20Nugget"
+          target="_blank"
+          class="btn-primary"
+        >
+          📲 Pesan Sekarang
+        </a>
+        <a href="#menu" class="btn-secondary">🍫 Lihat Menu</a>
+      </div>
+    </div>
+
+    <!-- Hero Image (floating) -->
+    <div class="hero-img-wrap">
+      <div class="hero-img-bg">
+        <!--
+          ✏️  GANTI src di bawah dengan foto produk Anda
+          Ukuran ideal: 500 × 500 px, rasio 1:1
+        -->
+        <img
+          src="pisang nugget 1.jpeg"
+          alt="Pisang Nugget Lezat"
+        >
+        <div class="hero-chip c1"><span class="dot"></span> Renyah & Lembut</div>
+        <div class="hero-chip c2"><span class="dot"></span> 4 Varian Topping</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       TENTANG PRODUK
+       ================================================================ -->
+  <section class="about" id="tentang">
+    <div class="about-grid">
+
+      <!-- Teks Kiri -->
+      <div>
+        <span class="section-label reveal">Tentang Kami</span>
+        <h2 class="section-title reveal reveal-delay-1">Crispy di Luar,<br>Lembut di Dalam</h2>
+        <p class="section-desc reveal reveal-delay-2">
+          Pisang Nugget kami dibuat dari pisang pilihan yang dibalut tepung renyah dan digoreng
+          sempurna. Setiap gigitan menghadirkan tekstur yang kontras — garing di luar, lembut dan
+          manis di dalam — dengan topping premium yang menggugah selera.
+        </p>
+
+        <!-- Fitur Cards -->
+        <div class="about-features">
+          <div class="feat-card reveal reveal-delay-1">
+            <div class="feat-icon">🍌</div>
+            <h4>Pisang Pilihan</h4>
+            <p>Dipilih dari pisang segar berkualitas setiap hari</p>
+          </div>
+          <div class="feat-card reveal reveal-delay-2">
+            <div class="feat-icon">🔥</div>
+            <h4>Digoreng Segar</h4>
+            <p>Dimasak fresh setiap pesanan, selalu renyah</p>
+          </div>
+          <div class="feat-card reveal reveal-delay-3">
+            <div class="feat-icon">🍫</div>
+            <h4>Topping Premium</h4>
+            <p>4 varian topping lezat yang bisa dikombinasikan</p>
+          </div>
+          <div class="feat-card reveal reveal-delay-4">
+            <div class="feat-icon">💰</div>
+            <h4>Harga Terjangkau</h4>
+            <p>Mulai Rp10.000 — cemilan enak, kantong aman</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gambar Kolom Kanan -->
+      <div class="about-img-col reveal reveal-delay-2">
+        <!--
+          ✏️  Ganti ketiga src di bawah dengan foto produk Anda
+        -->
+        <img
+          src="pisang crispy.jpg"
+          alt="Pisang Nugget"
+        >
+        <img
+          src="Pisang pasir mix.jpg"
+          alt="Topping Coklat"
+        >
+        <img
+          src="Resep-Pisang-Nugget.webp"
+          alt="Topping Keju"
+        >
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       MENU / VARIAN TOPPING
+       ================================================================ -->
+  <section class="menu" id="menu">
+    <div class="menu-header">
+      <span class="section-label reveal">Menu Kami</span>
+      <h2 class="section-title reveal reveal-delay-1">Pilihan Topping Favorit</h2>
+      <p class="section-desc reveal reveal-delay-2">
+        Pilih topping favoritmu atau kombinasikan semuanya untuk pengalaman rasa yang tak terlupakan!
+      </p>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Card: Coklat -->
+      <div class="menu-card reveal reveal-delay-1">
+        <div class="menu-card-img-wrap">
+          <!-- ✏️ Ganti src dengan foto topping coklat Anda -->
+          <img
+            class="menu-card-img"
+            src="nugget coklat.jpg"
+            alt="Pisang Nugget Topping Coklat"
+          >
+        </div>
+        <span class="menu-badge">🔥 Favorit</span>
+        <div class="menu-card-body">
+          <h3>Coklat</h3>
+          <p>Lelehan coklat manis premium yang membalut sempurna setiap potongan pisang nugget</p>
+          <div class="menu-topping-icons">
+            <span class="t-icon">🍫</span>
+            <span class="t-icon">✨</span>
+            <span class="t-icon">💛</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: Tiramisu -->
+      <div class="menu-card reveal reveal-delay-2">
+        <div class="menu-card-img-wrap">
+          <!-- ✏️ Ganti src dengan foto topping tiramisu Anda -->
+          <img
+            class="menu-card-img"
+            src="nugget tiramisu.jpg"
+            alt="Pisang Nugget Topping Tiramisu"
+          >
+        </div>
+        <span class="menu-badge">⭐ New</span>
+        <div class="menu-card-body">
+          <h3>Tiramisu</h3>
+          <p>Perpaduan krim tiramisu Italia dengan bubuk kopi yang memberikan rasa unik dan mewah</p>
+          <div class="menu-topping-icons">
+            <span class="t-icon">☕</span>
+            <span class="t-icon">🍮</span>
+            <span class="t-icon">✨</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: Matcha -->
+      <div class="menu-card reveal reveal-delay-3">
+        <div class="menu-card-img-wrap">
+          <!-- ✏️ Ganti src dengan foto topping matcha Anda -->
+          <img
+            class="menu-card-img"
+            src="nugget matcha.jpg"
+            alt="Pisang Nugget Topping Matcha"
+          >
+        </div>
+        <span class="menu-badge">🌿 Hits</span>
+        <div class="menu-card-body">
+          <h3>Matcha</h3>
+          <p>Krim matcha Jepang yang harum dan sedikit pahit berpadu sempurna dengan manisnya pisang</p>
+          <div class="menu-topping-icons">
+            <span class="t-icon">🍵</span>
+            <span class="t-icon">🌿</span>
+            <span class="t-icon">💚</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card: Keju -->
+      <div class="menu-card reveal reveal-delay-4">
+        <div class="menu-card-img-wrap">
+          <!-- ✏️ Ganti src dengan foto topping keju Anda -->
+          <img
+            class="menu-card-img"
+            src="nugget keju.jpg"
+            alt="Pisang Nugget Topping Keju"
+          >
+        </div>
+        <span class="menu-badge">🧀 Classic</span>
+        <div class="menu-card-body">
+          <h3>Keju</h3>
+          <p>Taburan keju cheddar leleh yang gurih dan asin menciptakan kombinasi manis-gurih yang adiktif</p>
+          <div class="menu-topping-icons">
+            <span class="t-icon">🧀</span>
+            <span class="t-icon">🧂</span>
+            <span class="t-icon">🤤</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       HARGA
+       ================================================================ -->
+  <section class="harga" id="harga">
+    <span class="section-label reveal">Harga</span>
+    <h2 class="section-title reveal reveal-delay-1">Harga Bersahabat,<br>Rasa Bintang Lima</h2>
+    <p class="section-desc reveal reveal-delay-2">
+      Cemilan premium dengan harga yang terjangkau — cocok untuk semua kalangan!
+    </p>
+
+    <div class="price-cards">
+
+      <!-- Porsi Biasa -->
+      <div class="price-card reveal reveal-delay-1">
+        <div class="price-card-icon">🍌</div>
+        <h3>Porsi Biasa</h3>
+        <p>5 pcs pisang nugget dengan 1 pilihan topping favoritmu</p>
+        <span class="price-tag">Rp10.000 <small>/porsi</small></span>
+      </div>
+
+      <!-- Porsi Spesial (featured) -->
+      <div class="price-card featured reveal reveal-delay-2">
+        <div class="price-card-icon">🍌🍫</div>
+        <h3>Porsi Spesial</h3>
+        <p>8 pcs pisang nugget dengan 2 pilihan topping kombinasi</p>
+        <span class="price-tag">Rp15.000 <small>/porsi</small></span>
+      </div>
+
+      <!-- Party Pack -->
+      <div class="price-card reveal reveal-delay-3">
+        <div class="price-card-icon">🎁</div>
+        <h3>Party Pack</h3>
+        <p>Cocok untuk acara atau kumpul bareng — hubungi kami</p>
+        <span class="price-tag" style="font-size:1.4rem">
+          Hubungi Kami <small>via WA</small>
+        </span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       GALERI
+       ================================================================ -->
+  <section class="galeri" id="galeri">
+    <div class="galeri-header">
+      <span class="section-label reveal">Galeri</span>
+      <h2 class="section-title reveal reveal-delay-1">Yuk Lihat Lebih Dekat!</h2>
+      <p class="section-desc reveal reveal-delay-2">
+        Setiap foto menceritakan kelezatan yang sesungguhnya. Tidak percaya? Coba sendiri!
+      </p>
+    </div>
+
+    <div class="galeri-grid">
+      <!-- ✏️ Ganti semua src di bawah dengan foto produk Anda -->
+
+      <div class="galeri-item reveal">
+        <img
+          src="nugget coklat x keju.jpg"
+          alt="Pisang Nugget Coklat Keju"
+        >
+        <div class="galeri-overlay"><span>Coklat & Keju</span></div>
+      </div>
+
+      <div class="galeri-item reveal reveal-delay-1">
+        <img
+          src="nugget coklat 2.jpg"
+          alt="Topping Coklat"
+        >
+        <div class="galeri-overlay"><span>Topping Coklat</span></div>
+      </div>
+
+      <div class="galeri-item reveal reveal-delay-2">
+        <img
+          src="nugget tiramisu 2.jpg"
+          alt="Tiramisu"
+        >
+        <div class="galeri-overlay"><span>Tiramisu</span></div>
+      </div>
+
+      <div class="galeri-item reveal reveal-delay-3">
+        <img
+          src="nugget matcha 2.jpg"
+          alt="Matcha"
+        >
+        <div class="galeri-overlay"><span>Matcha</span></div>
+      </div>
+
+      <div class="galeri-item reveal reveal-delay-4">
+        <img
+          src="nugget keju.jpg"
+          alt="Keju"
+        >
+        <div class="galeri-overlay"><span>Keju</span></div>
+      </div>
+
+      <div class="galeri-item reveal reveal-delay-2">
+        <img
+          src="nugget mix.jpg"
+          alt="Mix Topping"
+        >
+        <div class="galeri-overlay"><span>Mix Topping</span></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       KONTAK & PEMESANAN
+       ================================================================ -->
+  <section class="kontak" id="kontak">
+    <div class="kontak-grid">
+
+      <!-- Info Kontak -->
+      <div class="kontak-info">
+        <span class="section-label reveal">Hubungi Kami</span>
+        <h2 class="reveal reveal-delay-1">Mau Pesan?<br>Gampang Banget!</h2>
+        <p class="reveal reveal-delay-2">
+          Langsung chat kami via WhatsApp atau kunjungi langsung ke lokasi kami.
+          Pesanan siap dalam hitungan menit!
+        </p>
+
+        <div class="contact-item reveal reveal-delay-1">
+          <div class="contact-icon">📱</div>
+          <div class="contact-text">
+            <strong>WhatsApp</strong>
+            0822-8403-4734
+          </div>
+        </div>
+
+        <div class="contact-item reveal reveal-delay-2">
+          <div class="contact-icon">📍</div>
+          <div class="contact-text">
+            <strong>Alamat</strong>
+            Jl. Balai Desa, Rangkah Kidul, Kec. Sidoarjo,<br>
+            Kabupaten Sidoarjo, Jawa Timur 61234
+          </div>
+        </div>
+
+        <div class="contact-item reveal reveal-delay-3">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-text">
+            <strong>Jam Buka</strong>
+            Setiap Hari: 08.00 – 21.00 WIB
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/6282284034734?text=Halo%20kak,%20saya%20mau%20pesan%20Pisang%20Nugget%20nih!%20%F0%9F%8D%8C"
+          target="_blank"
+          class="wa-btn reveal reveal-delay-4"
+        >
+          <!-- WhatsApp SVG Icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Chat WhatsApp Sekarang
+        </a>
+      </div>
+
+      <!-- Peta / Lokasi -->
+      <div class="reveal reveal-delay-2">
+        <div class="kontak-map">
+          <div class="map-placeholder">
+            <div class="map-pin">📍</div>
+            <p>Rangkah Kidul, Sidoarjo</p>
+            <a
+              href="https://maps.google.com/?q=Rangkah+Kidul+Sidoarjo"
+              target="_blank"
+              style="font-size:0.8rem; color:#2E7D32; text-decoration:underline;"
+            >
+              Buka di Google Maps →
+            </a>
+          </div>
+          <div class="kontak-card-info">
+            <h4>🏪 Toko Pisang Nugget</h4>
+            <p>Jl. Balai Desa, Rangkah Kidul, Kec. Sidoarjo, Kabupaten Sidoarjo, Jawa Timur 61234</p>
+            <span class="open-badge">✅ Buka Sekarang</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer>
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="nav-logo-icon"></div>
+          <img src="logo_pisang_nugget-removebg-preview.png" alt ="Logo Pisang Nugget" style="width:48px; heigth:aoto;">
+          Pisang<span>Nugget</span>
+        </div>
+        <p>
+          Cemilan renyah kekinian dari Sidoarjo dengan berbagai topping premium.
+          Dibuat dengan cinta, disajikan dengan senyum.
+        </p>
+      </div>
+
+      <!-- Navigasi -->
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#harga">Harga</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Sosial Media -->
+      <div class="footer-col">
+        <h4>Ikuti Kami</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Instagram">📸</a>
+          <a href="#" class="social-link" title="TikTok">🎵</a>
+          <a href="https://wa.me/6282284034734" class="social-link" title="WhatsApp" target="_blank">💬</a>
+        </div>
+        <ul style="margin-top:16px;">
+          <li><a href="#">📸 @pisangnugget.sda</a></li>
+          <li><a href="#">🎵 @pisangnugget</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Pisang Nugget Sidoarjo. Semua hak dilindungi.</p>
+      <p>Dibuat dengan <span class="heart">❤️</span> di Sidoarjo, Jawa Timur</p>
+    </div>
+  </footer>
+
+
+  <!-- ================================================================
+       FLOATING WHATSAPP BUTTON
+       ================================================================ -->
+  <a
+    href="https://wa.me/6282284034734?text=Halo%20kak,%20saya%20mau%20pesan%20Pisang%20Nugget!%20%F0%9F%8D%8C"
+    target="_blank"
+    class="floating-wa"
+    title="Chat WhatsApp"
+    aria-label="Hubungi via WhatsApp"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+
+  <!-- External JavaScript (diletakkan di akhir body) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
